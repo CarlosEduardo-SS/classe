@@ -1,8 +1,5 @@
 package com.aula.classe.controller;
 
-import java.util.ArrayList;
-import java.util.List;
-
 import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;
 import org.springframework.web.bind.annotation.GetMapping;
@@ -10,50 +7,25 @@ import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestParam;
 
 
-import com.aula.classe.model.Produto;
+import com.aula.classe.model.Aluno;
 
 @Controller
 public class PageController {
-    
-    //A página não precisa recebercada atributo separadamente pois o objeto é enviado pelo model, e as informações recebidas na página são alteradas diretamente no controller, sendo enviadas pelo método Get. Assim não é necessário criar um um atributo para cada mudança.
 
-    @GetMapping("/produto")
-    public String produto(Model model) {
-
-        Produto produto = new Produto("Teclado", 120.0, 5);
-
-        model.addAttribute("produto", produto);
-
-        return "produto";
-    }
-
-    @GetMapping("/cadastro")
-    public String cadastro() {
-        return "cadastro";
+    @GetMapping("/aluno")
+    public String aluno() {
+        return "aluno";
     }
 
     @PostMapping("/resultado")
     public String resultado(@RequestParam String nome,
-                            @RequestParam double preco,
-                            @RequestParam int quantidade,
+                            @RequestParam int idade,
+                            @RequestParam double nota,
                             Model model) {
-        Produto produto = new Produto(nome, preco, quantidade);
+        Aluno aluno = new Aluno(nome, idade, nota);
 
-        model.addAttribute("produto", produto);
+        model.addAttribute("aluno", aluno);
 
         return "resultado";
-    }
-
-    @GetMapping("/lista_de_produtos")
-    public String  listaDeProdutos(Model model) {
-        List<Produto> produtos = new ArrayList<>();
-
-        produtos.add(new Produto("Teclado", 120.0, 5));
-        produtos.add(new Produto("Mouse", 80.0, 10));
-        produtos.add(new Produto("Monitor", 900.0, 2));
-
-        model.addAttribute("produtos", produtos);
-
-        return "lista_de_produtos";
     }
 }

@@ -3,21 +3,21 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Produto</title>
+    <title>Resultado</title>
   </head>
   <body>
-    <h1>Cadastro de produto</h1>
+    <h1>Dados do aluno</h1>
 
-    <p>Nome: <span th:text="${produto.nome}"></span></p>
-    <p>Preço: <span th:text="${produto.preco}"></span></p>
-    <p>Quantidade: <span th:text="${produto.quantidade}"></span></p>
+    <p>Nome: <span th:text="${aluno.nome}"></span></p>
+    <p>Idade: <span th:text="${aluno.idade}"></span></p>
+    <p>Nota: <span th:text="${aluno.nota}"></span></p>
     <p>
-      Total:
-      <span th:text="${#numbers.formatDecimal(produto.total, 1, 2)}"></span>
+      Situação:
+      <span th:text="${aluno.verificarSituacao}"></span>
     </p>
 
-    <a href="lista_de_produtos">Lista de Produtos</a>
+    <a href="/aluno">Voltar para o cadastro</a>
     <br /><br />
-    <a href="/">Voltar</a>
+    <a href="/">Voltar para o inicio</a>
   </body>
 </html>
