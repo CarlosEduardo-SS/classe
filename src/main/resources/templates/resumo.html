@@ -1,0 +1,38 @@
+<!doctype html>
+<html xmlns:th="http://www.thymeleaf.org">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Resumo</title>
+  </head>
+  <body>
+    <h1>Resumo</h1>
+
+    <hr />
+
+    <h2>Produto</h2>
+    <p>Nome: <span th:text="${produto.nome}"></span></p>
+    <p>Preço: R$ <span th:text="${produto.preco}"></span></p>
+    <p>Quantidade: <span th:text="${produto.quantidade}"></span></p>
+    <p>Total: R$ <span th:text="${produto.total}"></span></p>
+
+    <hr />
+
+    <h2>Aluno</h2>
+    <p>Nome: <span th:text="${aluno.nome}"></span></p>
+    <p>Curso: <span th:text="${aluno.curso}"></span></p>
+    <p>Média: <span th:text="${aluno.media}"></span></p>
+    <p>Situação: <span th:text="${aluno.situacao}"></span></p>
+
+    <hr />
+
+    <h2>Livro</h2>
+    <p>Título: <span th:text="${livro.titulo}"></span></p>
+    <p>Autor: <span th:text="${livro.autor}"></span></p>
+    <p>Ano: <span th:text="${livro.ano}"></span></p>
+    <p>Status: <span th:text="${livro.status}"></span></p>
+
+    <hr />
+
+    <a href="/">Voltar para o inicio</a>
+  </body>
+</html>

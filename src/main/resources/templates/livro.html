@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Livros</title>
+  </head>
+  <body>
+    <h1>Livros</h1>
+
+    <table border="1">
+      <tr>
+        <th>Titulo:</th>
+        <th>Autor:</th>
+        <th>Ano:</th>
+        <th>Disponivel?</th>
+      </tr>
+
+      <tr th:each="livro : ${livros}">
+        <td th:text="${livro.titulo}"></td>
+        <td th:text="${livro.autor}"></td>
+        <td th:text="${livro.ano}"></td>
+        <td th:text="${livro.disponivel}"></td>
+      </tr>
+    </table>
+
+    <br />
+
+    <a href="/">Voltar</a>
+  </body>
+</html>

@@ -6,9 +6,9 @@
     <title>Aluno</title>
   </head>
   <body>
-    <h1>Cadastre o aluno</h1>
+    <h1>Cadastro de aluno</h1>
 
-    <form action="/resultado" method="post">
+    <form action="/aluno-resultado" method="post">
       <label>Nome: </label>
       <input type="text" name="nome" />
 
@@ -19,15 +19,25 @@
 
       <br /><br />
 
-      <label>Nota: </label>
-      <input type="float" name="nota" />
+      <label>Curso: </label>
+      <input type="text" name="curso" />
+
+      <br /><br />
+
+      <label>Nota 1: </label>
+      <input type="float" name="nota1" />
+
+      <br /><br />
+
+      <label>Nota 2: </label>
+      <input type="float" name="nota2" />
 
       <br /><br />
 
       <button type="submit">Cadastrar</button>
 
       <br /><br />
-      <a href="/">Voltar para o inicio</a>
+      <a href="/">Voltar</a>
     </form>
   </body>
 </html>
