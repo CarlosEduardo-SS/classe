@@ -14,18 +14,22 @@
 
     <br /><br />
 
-    <table border="1">
+    <p th:if="${alunos.isEmpty()}">Nenhum produto cadastrado.</p>
+
+    <br />
+
+    <table th:if="${!alunos.isEmpty()}" border="1">
       <tr>
         <th>Nome</th>
         <th>Idade</th>
-        <th>Nota</th>
+        <th>Média</th>
         <th>Situação</th>
       </tr>
 
       <tr th:each="aluno : ${alunos}">
         <td th:text="${aluno.nome}"></td>
         <td th:text="${aluno.idade}"></td>
-        <td th:text="${aluno.nota}"></td>
+        <td th:text="${aluno.media}"></td>
         <td th:text="${aluno.situacao}"></td>
       </tr>
     </table>

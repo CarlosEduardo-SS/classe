@@ -10,7 +10,9 @@
     <hr />
     <br />
 
-    <form action="/alunos" method="post">
+    <p th:if="${erro != null}" th:text="${erro}"></p>
+
+    <form action="/alunos/cadastrar" method="post">
       <label>Nome:</label>
       <input type="text" name="nome" />
 
@@ -21,12 +23,18 @@
 
       <br /><br />
 
-      <label>Nota:</label>
-      <input type="float" name="nota" />
+      <label>Média:</label>
+      <input type="float" name="media" />
 
       <br /><br />
 
       <button type="submit">Cadastrar</button>
     </form>
+
+    <br /><br />
+    <hr />
+
+    <a href="/">Voltar ao inicio</a>
+    <hr />
   </body>
 </html>

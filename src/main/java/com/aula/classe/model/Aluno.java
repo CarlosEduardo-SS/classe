@@ -3,12 +3,12 @@ package com.aula.classe.model;
 public class Aluno {
     private String nome;
     private int idade;
-    private double nota;
+    private double media;
 
-    public Aluno(String nome, int idade, double nota) {
+    public Aluno(String nome, int idade, double media) {
         this.nome = nome;
         this.idade = idade;
-        this.nota = nota;
+        this.media = media;
     }
 
     public String getNome(){
@@ -19,12 +19,12 @@ public class Aluno {
         return idade;
     }
 
-    public double getNota(){
-        return nota;
+    public double getMedia(){
+        return media;
     }
 
     public String getSituacao(){
-        if (getNota() >= 7) {
+        if (getMedia() >= 7) {
             return "Aprovado";
         }else {
             return "Reprovado";
