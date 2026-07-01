@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html xmlns:th="http://www.thymeleaf.org">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -7,6 +7,8 @@
   </head>
   <body>
     <h1>Lista de Produtos</h1>
+
+    <h3>Esta é a página de produtos que criei!</h3>
 
     <table border="1">
       <tr>
@@ -23,9 +25,31 @@
         <td th:text="${produto.total}"></td>
       </tr>
     </table>
+    <table border="1">
+      <tr>
+        <th>Total de produtos</th>
+      </tr>
+      <tr>
+        <th>
+          <tr>
+            <td th:text="${quantidadeProdutos}"></td>
+          </tr>
+        </th>
+      </tr>
+    </table>
+    <table border="1">
+      <tr>
+        <th>Valor total (Geral)</th>
+      </tr>
+      <tr>
+        <td th:text="${totalGeral}"></td>
+      </tr>
+    </table>
 
     <br /><br />
 
     <a href="/">Voltar ao inicio</a>
+    <br /><br />
+    <a href="/alunos">Ir para página de alunos</a>
   </body>
 </html>

@@ -22,6 +22,7 @@ public class Produto {
     public int getQuantidade() {
         return quantidade;
     }
+
     public double getTotal() {
         return preco * quantidade;
     }

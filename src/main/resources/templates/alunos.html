@@ -1,0 +1,35 @@
+<!doctype html>
+<html xmlns:th="http://www.thymeleaf.org">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Alunos</title>
+  </head>
+  <body>
+    <h1>Lista de Alunos</h1>
+
+    <h3>Esta é a página de alunos que criei!</h3>
+
+    <table border="1">
+      <tr>
+        <th>Nome</th>
+        <th>Curso</th>
+        <th>Média</th>
+        <th>Situação</th>
+      </tr>
+
+      <tr th:each="aluno : ${alunos}">
+        <td th:text="${aluno.nome}"></td>
+        <td th:text="${aluno.curso}"></td>
+        <td th:text="${aluno.media}"></td>
+        <td th:text="${aluno.situacao}"></td>
+      </tr>
+    </table>
+
+    <br /><br />
+
+    <a href="/">Voltar ao inicio</a>
+    <br /><br />
+    <a href="/produtos">Ir para página de produtos</a>
+  </body>
+</html>
