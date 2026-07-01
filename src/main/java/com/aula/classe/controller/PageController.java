@@ -1,31 +1,28 @@
 package com.aula.classe.controller;
 
+import java.util.ArrayList;
+import java.util.List;
+
 import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;
 import org.springframework.web.bind.annotation.GetMapping;
-import org.springframework.web.bind.annotation.PostMapping;
-import org.springframework.web.bind.annotation.RequestParam;
 
-
-import com.aula.classe.model.Aluno;
+import com.aula.classe.model.Produto;
 
 @Controller
 public class PageController {
 
-    @GetMapping("/aluno")
-    public String aluno() {
-        return "aluno";
-    }
+    @GetMapping("/produtos")
+    public String produtos(Model model) {
 
-    @PostMapping("/resultado")
-    public String resultado(@RequestParam String nome,
-                            @RequestParam int idade,
-                            @RequestParam double nota,
-                            Model model) {
-        Aluno aluno = new Aluno(nome, idade, nota);
+        List<Produto> produtos = new ArrayList<>();
 
-        model.addAttribute("aluno", aluno);
+        produtos.add(new Produto("Teclado", 120.0, 5));
+        produtos.add(new Produto("Mouse", 80.0, 10));
+        produtos.add(new Produto("Monitor", 900.0, 2));
 
-        return "resultado";
+        model.addAttribute("produtos", produtos);
+
+        return "produtos";
     }
 }
