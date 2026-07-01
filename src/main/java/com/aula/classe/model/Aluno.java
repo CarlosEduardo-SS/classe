@@ -2,29 +2,29 @@ package com.aula.classe.model;
 
 public class Aluno {
     private String nome;
-    private String curso;
-    private double media;
+    private int idade;
+    private double nota;
 
-    public Aluno(String nome, String curso, double media) {
+    public Aluno(String nome, int idade, double nota) {
         this.nome = nome;
-        this.curso = curso;
-        this.media = media;
+        this.idade = idade;
+        this.nota = nota;
     }
 
     public String getNome(){
         return nome;
     }
 
-    public String getCurso(){
-        return curso;
+    public int getIdade(){
+        return idade;
     }
 
-    public double getMedia(){
-        return media;
+    public double getNota(){
+        return nota;
     }
 
     public String getSituacao(){
-        if (getMedia() >= 7) {
+        if (getNota() >= 7) {
             return "Aprovado";
         }else {
             return "Reprovado";
